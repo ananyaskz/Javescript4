@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=>, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p>Lets find the largest number</p>
+    <p id="answer"></p>
+    <script>
+        function maxfun( ) {
+            var max = 0;
+            //arg length is 5 here
+            for (i=0; i< arguments.length; i++) {
+                if (arguments[i] > max) {
+                    max = arguments[i];
+                }
+            }
+            return max;
+        }
+        document.getElementById("answer").innerHTML =  maxfun(20,71,25,70,30);
+        </script>
+</body>
+</html>

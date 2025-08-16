@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Javascript objects and property</h1>
+    <p> We can access any elements in the object using dot (.) operator </p>
+    <p id="demo"></p>
+    <script>
+        person={
+            FirstName:"Hyunjin",
+            LastName:"Hwang",
+            Age: 25,
+            Address:"Seoul,Korea",
+        };
+        document.getElementById("demo").innerHTML = person.FirstName + " " + person.LastName + " is " + person.Age + "  who lives in  " + person.Address;
+    </script>
+</body>
+</html>
